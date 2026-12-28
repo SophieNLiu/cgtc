@@ -2,31 +2,6 @@
 
     {
 
-    "slug": "thanksgiving-2026",
-
-    "title": "感恩节🍂",
-
-    "date": "2026-10-11 2:00 pm - 6:30 pm",
-
-    "location": "恩理教会",
-
-    "description": "感恩主日：主日崇拜・主日学・感恩聚餐。让我们在感恩的季节，一同来到神的面前，数算恩典、献上感谢，在主里彼此相爱、欢聚！",
-
-    "images": [
-
-       "/images/C4B03B3F-481E-4D62-925E-BEB61E1A849F_1_105_c.jpeg",
-      "/images/681A02CB-23FE-4F6B-A6EA-8990A011C626_1_105_c.jpeg",
-      "/images/BDB13E82-31FC-49A8-B5C9-07F19A9FAF51_1_105_c.jpeg",
-      "/images/153A6D46-F696-4168-A3B8-3A877274A055_1_105_c.jpeg"
-
-    ],
-
-    "type": "past"
-
-  },
-
-    {
-
     "slug": "Christmas-2026",
 
     "title": "圣诞晚会🎉🎉🎉",
@@ -54,7 +29,6 @@
       "/images/2026_Christmas/E2752B4D-04F0-4588-B7EB-DDF612372ED3_4_5005_c.jpeg",
       "/images/2026_Christmas/0A565EC8-9814-40E6-BCEF-9AA0DCBFF1C2_1_105_c.jpeg",
       "/images/2026_Christmas/494391A4-5EF0-419A-9046-A437F23396B7_1_105_c.jpeg",
-      "/images/2026_Christmas/B7A33C59-670B-4F93-A48B-3106FED9C4B1_1_105_c.jpeg",
       "/images/2026_Christmas/7DE7F1A4-D3AE-4EE1-97B5-6D5E6755253B_1_105_c.jpeg",
       "/images/2026_Christmas/CC84C704-7321-4127-A950-9D30347EDEE9_1_105_c.jpeg",
       "/images/2026_Christmas/3563BF10-4D79-4057-8986-A5A345B4919E_1_105_c.jpeg",
@@ -62,12 +36,36 @@
       "/images/2026_Christmas/C044C8F2-1FB2-4FD0-9A12-F058BA9C8663_1_105_c.jpeg",
       "/images/2026_Christmas/C3BA7F2C-2092-4DC0-8C76-B9D7A5E77930_1_105_c.jpeg",
       "/images/2026_Christmas/22CA38EA-4CFB-442A-89C0-F4B4710F5A43_1_105_c.jpeg",
-      "/images/2026_Christmas/298ED0F3-BB95-4262-BF49-3E3A59D7FA2F_1_105_c.jpeg",
       "/images/2026_Christmas/3E0A7B01-401D-4F03-B98D-B3C28E7EF13F_1_105_c.jpeg",
       "/images/2026_Christmas/E178A184-A2C3-4D85-B47C-1C4ED5DF2FAA_1_105_c.jpeg"
     ],
     "type": "past",
-    "cover": "/images/2026_Christmas/AE68A322-318A-4AC7-9617-8ED26A0E8D11_1_105_c.jpeg"
+    "cover": "/images/2026_Christmas/4B72881A-F2EC-490A-A0B3-FF6846318C38_1_105_c.jpeg"
+
+  },
+
+    {
+
+    "slug": "thanksgiving-2026",
+
+    "title": "感恩节🍂",
+
+    "date": "2026-10-11 2:00 pm - 6:30 pm",
+
+    "location": "恩理教会",
+
+    "description": "感恩主日：主日崇拜・主日学・感恩聚餐。让我们在感恩的季节，一同来到神的面前，数算恩典、献上感谢，在主里彼此相爱、欢聚！",
+
+    "images": [
+
+       "/images/C4B03B3F-481E-4D62-925E-BEB61E1A849F_1_105_c.jpeg",
+      "/images/681A02CB-23FE-4F6B-A6EA-8990A011C626_1_105_c.jpeg",
+      "/images/BDB13E82-31FC-49A8-B5C9-07F19A9FAF51_1_105_c.jpeg",
+      "/images/153A6D46-F696-4168-A3B8-3A877274A055_1_105_c.jpeg"
+
+    ],
+
+    "type": "past"
 
   },
 
